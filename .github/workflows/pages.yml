@@ -31,11 +31,7 @@ jobs:
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            index.html
-            styles.css
-            script.js
-            assets
+          path: .
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4
