@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dfe5df"/>
+      <stop offset="1" stop-color="#b9c6c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="700" fill="url(#wall)"/>
+  <rect x="0" y="0" width="700" height="150" fill="#edf0ea"/>
+  <g stroke="#c4ccc7" stroke-width="5" fill="#f5f6f2">
+    <rect x="35" y="35" width="190" height="80" rx="3"/>
+    <rect x="255" y="35" width="190" height="80" rx="3"/>
+    <rect x="475" y="35" width="190" height="80" rx="3"/>
+  </g>
+  <g fill="#9faea8">
+    <rect x="70" y="56" width="120" height="8"/>
+    <rect x="290" y="56" width="120" height="8"/>
+    <rect x="510" y="56" width="120" height="8"/>
+  </g>
+  <rect x="0" y="150" width="700" height="28" fill="#0b1f3a"/>
+  <rect x="60" y="178" width="580" height="18" fill="#c99a52"/>
+  <g>
+    <rect x="70" y="470" width="560" height="165" rx="8" fill="#e9ece7"/>
+    <rect x="70" y="470" width="560" height="42" fill="#667c78"/>
+    <rect x="88" y="512" width="524" height="12" fill="#c6ceca"/>
+  </g>
+  <g>
+    <circle cx="245" cy="338" r="54" fill="#bc9a73"/>
+    <path d="M188 338c0-68 114-68 114 0z" fill="#f8f6ef"/>
+    <rect x="188" y="360" width="114" height="180" rx="42" fill="#f8f6ef"/>
+    <path d="M188 380h114v75H188z" fill="#0b1f3a"/>
+    <circle cx="245" cy="338" r="34" fill="#d8b58e"/>
+  </g>
+  <g>
+    <circle cx="455" cy="338" r="54" fill="#b58b64"/>
+    <path d="M398 338c0-68 114-68 114 0z" fill="#f8f6ef"/>
+    <rect x="398" y="360" width="114" height="180" rx="42" fill="#f8f6ef"/>
+    <path d="M398 380h114v75H398z" fill="#c99a52"/>
+    <circle cx="455" cy="338" r="34" fill="#d3a87f"/>
+  </g>
+  <g fill="#697c78">
+    <rect x="145" y="545" width="410" height="20" rx="10"/>
+    <rect x="160" y="565" width="380" height="12" rx="6"/>
+  </g>
+  <g fill="#d7ad60">
+    <circle cx="280" cy="500" r="28"/>
+    <circle cx="350" cy="500" r="28"/>
+    <circle cx="420" cy="500" r="28"/>
+  </g>
+</svg>
