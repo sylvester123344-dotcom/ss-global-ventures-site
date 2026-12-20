@@ -217,14 +217,39 @@ a { color: inherit; text-decoration: none; }
 }
 .team-card-founder {
   grid-column: 1 / -1;
-  min-height: 230px;
+  min-height: 340px;
   flex-direction: row;
   align-items: center;
-  gap: 28px;
-  padding: 34px;
+  gap: 38px;
+  padding: 36px;
   background: var(--navy);
   border-color: var(--navy);
   color: white;
+}
+.founder-photo {
+  width: 235px;
+  height: 268px;
+  flex: 0 0 235px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 4px;
+  background: linear-gradient(145deg, #d7b778 0%, #b98b49 100%);
+  border: 5px solid rgba(255,255,255,.12);
+}
+.founder-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.founder-photo span {
+  color: var(--navy);
+  font: 800 38px "Manrope", "Segoe UI", sans-serif;
+  letter-spacing: -.05em;
+}
+.founder-photo:has(img) span {
+  display: none;
 }
 .team-card:not(.team-card-founder) .team-avatar {
   width: 54px;
@@ -238,17 +263,11 @@ a { color: inherit; text-decoration: none; }
   font-size: 10px;
   line-height: 1.4;
 }
-.team-card-founder .team-avatar {
-  width: 112px;
-  height: 112px;
-  flex: 0 0 112px;
-  font-size: 24px;
-}
 .team-card-founder .team-details h3 {
-  font-size: 28px;
+  font-size: 34px;
 }
 .team-card-founder .team-details p {
-  font-size: 13px;
+  font-size: 14px;
 }
 .team-avatar {
   width: 68px;
@@ -376,14 +395,14 @@ a { color: inherit; text-decoration: none; }
   .team-card { min-height: 175px; }
   .team-card-founder {
     grid-column: 1 / -1;
-    min-height: 190px;
+    min-height: 250px;
     padding: 24px;
+    gap: 22px;
   }
-  .team-card-founder .team-avatar {
-    width: 82px;
-    height: 82px;
-    flex-basis: 82px;
-    font-size: 19px;
+  .founder-photo {
+    width: 140px;
+    height: 180px;
+    flex-basis: 140px;
   }
   .team-card-founder .team-details h3 { font-size: 21px; }
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
