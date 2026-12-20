@@ -131,6 +131,38 @@ a { color: inherit; text-decoration: none; }
 .service-card a { margin-top: auto; font-size: 13px; font-weight: 700; }
 .service-card a span { float: right; }
 
+.catering { background: #f8f6f1; }
+.catering-heading { margin-bottom: 42px; }
+.catering-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.catering-card { background: white; border: 1px solid var(--line); overflow: hidden; transition: transform .25s, box-shadow .25s; }
+.catering-card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(11,31,58,.11); }
+.catering-image { height: 220px; background-position: center; background-size: cover; }
+.catering-indoor { background-image: url("assets/service-events.svg"); }
+.catering-outdoor { background-image: url("assets/service-menus.svg"); }
+.catering-home { background-image: url("assets/service-meals.svg"); }
+.catering-card-body { padding: 26px; }
+.catering-label { margin: 0 0 8px; color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.catering-card h3 { margin: 0 0 22px; color: var(--navy); font: 700 21px "Manrope", "Segoe UI", sans-serif; }
+.catering-price { display: flex; align-items: baseline; gap: 8px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.catering-price strong { color: var(--navy); font: 800 28px "Manrope", "Segoe UI", sans-serif; }
+.catering-price span { color: var(--muted); font-size: 12px; }
+.catering-card a { display: flex; justify-content: space-between; margin-top: 18px; color: var(--navy); font-size: 13px; font-weight: 800; }
+
+.why { background: var(--navy); color: white; }
+.why-heading { text-align: center; margin-bottom: 42px; }
+.why-heading .eyebrow { color: #d7b778; }
+.why-heading h2 { margin: 0; color: white; font: 800 clamp(38px, 5vw, 54px)/1.06 "Manrope", "Segoe UI", sans-serif; letter-spacing: -.045em; }
+.impact-grid { display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid rgba(255,255,255,.14); border-bottom: 1px solid rgba(255,255,255,.14); }
+.impact-grid article { min-height: 150px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border-right: 1px solid rgba(255,255,255,.14); }
+.impact-grid article:last-child { border-right: 0; }
+.impact-grid strong { color: #d7b778; font: 800 48px "Manrope", "Segoe UI", sans-serif; }
+.impact-grid span { max-width: 220px; margin-top: 8px; color: #cbd4df; font-size: 13px; }
+
+.about { background: white; }
+.about-grid { display: grid; grid-template-columns: 1fr 520px; align-items: end; gap: 60px; }
+.about-grid h2 { max-width: 620px; }
+.about-grid > p { margin: 0 0 8px; color: var(--muted); font-size: 17px; line-height: 1.8; }
+
 .hygiene { background: var(--cream); }
 .hygiene-grid { display: grid; grid-template-columns: 46% 54%; align-items: center; }
 .hygiene-visual { height: 560px; position: relative; }
@@ -250,6 +282,7 @@ a { color: inherit; text-decoration: none; }
   .hero-grid { grid-template-columns: 54% 46%; }
   .hero h1 { font-size: 58px; }
   .service-grid { grid-template-columns: repeat(2,1fr); }
+  .catering-grid { grid-template-columns: repeat(3,1fr); }
   .hygiene-grid { grid-template-columns: 44% 56%; }
   .hygiene-copy { padding-left: 10px; }
   .contact-grid { grid-template-columns: 1fr 470px; }
@@ -285,6 +318,13 @@ a { color: inherit; text-decoration: none; }
   .section h2 { font-size: 40px; }
   .service-grid { grid-template-columns: 1fr; }
   .service-card { min-height: 400px; }
+  .catering-grid { grid-template-columns: 1fr; }
+  .catering-image { height: 200px; }
+  .impact-grid { grid-template-columns: 1fr; }
+  .impact-grid article { min-height: 130px; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .impact-grid article:last-child { border-bottom: 0; }
+  .impact-grid strong { font-size: 42px; }
+  .about-grid { grid-template-columns: 1fr; gap: 20px; }
   .hygiene-grid { grid-template-columns: 1fr; }
   .hygiene-visual { height: 420px; }
   .hygiene-image { right: 24px; }
