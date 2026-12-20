@@ -198,14 +198,14 @@ a { color: inherit; text-decoration: none; }
 .leadership-heading { margin-bottom: 42px; }
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 16px;
 }
 .team-card {
-  min-height: 220px;
+  min-height: 180px;
   background: white;
   border: 1px solid var(--line);
-  padding: 26px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -216,9 +216,39 @@ a { color: inherit; text-decoration: none; }
   box-shadow: 0 16px 35px rgba(11,31,58,.10);
 }
 .team-card-founder {
+  grid-column: 1 / -1;
+  min-height: 230px;
+  flex-direction: row;
+  align-items: center;
+  gap: 28px;
+  padding: 34px;
   background: var(--navy);
   border-color: var(--navy);
   color: white;
+}
+.team-card:not(.team-card-founder) .team-avatar {
+  width: 54px;
+  height: 54px;
+  font-size: 14px;
+}
+.team-card:not(.team-card-founder) .team-details h3 {
+  font-size: 16px;
+}
+.team-card:not(.team-card-founder) .team-details p {
+  font-size: 10px;
+  line-height: 1.4;
+}
+.team-card-founder .team-avatar {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+  font-size: 24px;
+}
+.team-card-founder .team-details h3 {
+  font-size: 28px;
+}
+.team-card-founder .team-details p {
+  font-size: 13px;
 }
 .team-avatar {
   width: 68px;
@@ -293,6 +323,8 @@ a { color: inherit; text-decoration: none; }
   .hygiene-grid { grid-template-columns: 44% 56%; }
   .hygiene-copy { padding-left: 10px; }
   .contact-grid { grid-template-columns: 1fr 470px; }
+  .team-grid { grid-template-columns: repeat(5, 1fr); }
+  .team-card:not(.team-card-founder) { padding: 16px; }
 }
 
 @media (max-width: 760px) {
@@ -341,7 +373,19 @@ a { color: inherit; text-decoration: none; }
   .process-grid article { padding: 26px 0; border-bottom: 1px solid var(--line); }
   .process-grid article:not(:last-child) { border-right: 0; margin-right: 0; }
   .team-grid { grid-template-columns: repeat(2, 1fr); }
-  .team-card { min-height: 200px; }
+  .team-card { min-height: 175px; }
+  .team-card-founder {
+    grid-column: 1 / -1;
+    min-height: 190px;
+    padding: 24px;
+  }
+  .team-card-founder .team-avatar {
+    width: 82px;
+    height: 82px;
+    flex-basis: 82px;
+    font-size: 19px;
+  }
+  .team-card-founder .team-details h3 { font-size: 21px; }
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
   .contact h2 { font-size: 40px; }
   .contact-form { grid-template-columns: 1fr; }
