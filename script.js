@@ -19,7 +19,8 @@ const formStatus = contactForm.querySelector(".form-status");
 
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  const email = new FormData(contactForm).get("email");
-  formStatus.textContent = `Thank you — we'll reach out to ${email} to arrange a walkthrough.`;
+  const formData = new FormData(contactForm);
+  const email = formData.get("email");
+  formStatus.textContent = `Thank you — we'll contact ${email} about your catering inquiry.`;
   contactForm.reset();
 });

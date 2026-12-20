@@ -253,16 +253,23 @@ a { color: inherit; text-decoration: none; }
 }
 
 .contact { background: var(--navy); color: white; padding: 78px 0; }
-.contact-grid { display: grid; grid-template-columns: 1fr 520px; align-items: end; }
+.contact-grid { display: grid; grid-template-columns: 1fr 520px; align-items: start; }
 .contact .eyebrow { color: #d7b778; }
 .contact h2 { color: white; font-size: 48px; line-height: 1.05; }
-.contact-form { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.contact-form { display: grid; gap: 10px; }
+.form-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .contact-form label { display: flex; flex-direction: column; }
 .contact-form label span { margin-bottom: 8px; font-size: 12px; color: #bfc8d5; }
-.contact-form input { height: 54px; border: 1px solid #536680; background: rgba(255,255,255,.06); color: white; padding: 0 16px; font: 14px "DM Sans", sans-serif; outline: none; }
-.contact-form input:focus { border-color: #d7b778; }
-.contact-form input::placeholder { color: #95a3b5; }
-.button-light { background: #d7b778; color: var(--navy); align-self: end; }
+.contact-form input,
+.contact-form textarea { border: 1px solid #536680; background: rgba(255,255,255,.06); color: white; padding: 0 16px; font: 14px "Segoe UI", Arial, sans-serif; outline: none; }
+.contact-form input { height: 54px; }
+.contact-form textarea { min-height: 104px; padding-top: 14px; resize: vertical; }
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: #d7b778; }
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: #95a3b5; }
+.note-field { grid-column: 1/-1; }
+.button-light { background: #d7b778; color: var(--navy); width: 100%; align-self: end; }
 .button-light:hover { background: #e8c98f; }
 .form-status { grid-column: 1/-1; min-height: 18px; margin: 4px 0 0; font-size: 13px; color: #d7e0ea; }
 
@@ -338,6 +345,8 @@ a { color: inherit; text-decoration: none; }
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
   .contact h2 { font-size: 40px; }
   .contact-form { grid-template-columns: 1fr; }
+  .form-fields { grid-template-columns: 1fr; }
+  .note-field { grid-column: auto; }
   .button-light { width: 100%; margin-top: 4px; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .footer-links { justify-self: start; }

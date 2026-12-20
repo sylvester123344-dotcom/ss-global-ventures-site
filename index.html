@@ -291,15 +291,29 @@
     <section class="contact" id="contact">
       <div class="container contact-grid">
         <div>
-          <p class="eyebrow">LET'S BUILD A BETTER WORKPLACE</p>
-          <h2>Ready to upgrade<br>your daily dining?</h2>
+          <p class="eyebrow">APPLY OR SEND AN INQUIRY</p>
+          <h2>Tell us what you<br>need catered.</h2>
         </div>
         <form class="contact-form" id="contact-form">
-          <label>
-            <span>Work email</span>
-            <input type="email" name="email" placeholder="you@company.com" required>
-          </label>
-          <button class="button button-light" type="submit">Request a site walkthrough <span aria-hidden="true">→</span></button>
+          <div class="form-fields">
+            <label>
+              <span>Email ID</span>
+              <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </label>
+            <label>
+              <span>Mobile number</span>
+              <input type="tel" name="mobile" placeholder="+91 98765 43210" autocomplete="tel" pattern="[0-9+() -]{8,18}" required>
+            </label>
+            <label>
+              <span>Pincode</span>
+              <input type="text" name="pincode" placeholder="560001" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" maxlength="6" required>
+            </label>
+            <label class="note-field">
+              <span>Note</span>
+              <textarea name="note" rows="4" placeholder="Tell us about the event, guest count, date or food requirement." required></textarea>
+            </label>
+          </div>
+          <button class="button button-light" type="submit">Submit inquiry <span aria-hidden="true">→</span></button>
           <p class="form-status" role="status"></p>
         </form>
       </div>
